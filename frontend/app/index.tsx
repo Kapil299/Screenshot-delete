@@ -62,6 +62,20 @@ export default function HomeScreen() {
           </TouchableOpacity>
         </View>
 
+        {/* Cooking Game Banner */}
+        <TouchableOpacity
+          style={styles.gameButton}
+          onPress={() => router.push('/game')}
+          activeOpacity={0.85}
+        >
+          <Text style={styles.gameButtonEmoji}>👨‍🍳</Text>
+          <View>
+            <Text style={styles.gameButtonTitle}>Bimiboo Kitchen Game</Text>
+            <Text style={styles.gameButtonSub}>Cook 15 dishes — pizza, biryani & more!</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={22} color="#fff" />
+        </TouchableOpacity>
+
         {/* Features */}
         <View style={styles.featuresContainer}>
           <Text style={styles.featuresTitle}>What We Check</Text>
@@ -177,6 +191,23 @@ const styles = StyleSheet.create({
     color: '#333',
     opacity: 0.7,
   },
+  gameButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#27AE60',
+    borderRadius: 14,
+    padding: 16,
+    marginBottom: 24,
+    gap: 12,
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.2,
+    shadowRadius: 5,
+  },
+  gameButtonEmoji: { fontSize: 36 },
+  gameButtonTitle: { fontSize: 16, fontWeight: 'bold', color: '#fff' },
+  gameButtonSub: { fontSize: 12, color: '#d4edda', marginTop: 2 },
   featuresContainer: {
     backgroundColor: '#16213e',
     padding: 20,

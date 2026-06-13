@@ -10,6 +10,8 @@ export default function RootLayout() {
         <Stack.Screen name="search" />
         <Stack.Screen name="product-detail" />
         <Stack.Screen name="brand-detail" />
+        <Stack.Screen name="game" />
+        <Stack.Screen name="cook" />
       </Stack>
     </SafeAreaProvider>
   );
