@@ -26,6 +26,9 @@
         "backgroundColor": "#1a1a2e"
       },
       "package": "com.indiafirst.app",
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "minSdkVersion": 24,
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
